@@ -1,0 +1,32 @@
+{
+  "name": "magpie-capy-bridge",
+  "version": "0.1.0",
+  "description": "Capy 桌面订阅供应商：通过本机 Capy 网关(127.0.0.1:54190)接入 Capy 账号可用模型",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OWNER/magpie-capy-bridge.git"
+  },
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "magpie-plugin",
+    "capy",
+    "provider"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "name": "Capy 本机网关",
+    "summary": {
+      "zh": "接入 Capy 桌面订阅，通过本机 Capy 网关(127.0.0.1:54190)使用账号可用模型。",
+      "en": "Use Capy desktop subscription models via the local Capy gateway on 127.0.0.1:54190."
+    }
+  }
+}
